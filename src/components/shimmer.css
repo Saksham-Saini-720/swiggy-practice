@@ -1,0 +1,33 @@
+.shimmer-card {
+    height: 500px;
+    width: 250px;
+    margin : 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px grey;
+    background-color: #f0f0f0;
+    animation: shimmer 1.5s infinite;
+    }
+
+.image {
+    height: 200px;
+    width: 100%;
+    background-color: #b9b9b9d6;
+    animation: shimmer 1.5s infinite;
+}
+
+.shim-h3{
+    height: 20px;
+    width: 80%;
+    margin: 20px 0;
+    background-color: #e0e0e0;
+    animation: shimmer 1.5s infinite;
+
+}
+
+.shim-h4{
+    height: 15px;
+    width: 60%;
+    margin: 20px 0;
+    background-color: #e0e0e0;
+    animation: shimmer 1.5s infinite;
+}
